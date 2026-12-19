@@ -5,12 +5,12 @@ brief parenthetical reason (at most 140 characters), to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and prints it. The
 line was picked from an 18-candidate pool across six premise
 clusters; five finalists are committed as successive revisions,
-champion last. This revision: 4 of 5, scheduled success email.
+champion last. This revision: 5 of 5, champion, intern has prod.
 """
 
 import os
 
-LINE = "Backup Never Ran (the success email was scheduled, not earned)"
+LINE = "Intern Has Prod (he was only looking for the bathroom)"
 
 
 def main() -> None:
